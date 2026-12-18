@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>買い物リスト</title>
+<style>
+body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#fafafa;color:#222;min-height:100vh}
+main{max-width:420px;margin:0 auto;padding:16px 16px 96px}
+h1{font-size:20px;margin:0 0 12px}
+.bar{display:flex;gap:8px;margin-bottom:12px}
+ul{list-style:none;margin:0;padding:0}
+li{display:flex;align-items:center;gap:6px;background:#fff;border:1px solid #ddd;border-radius:6px;padding:8px 10px;margin-bottom:6px}
+li span{flex:1}
+button{font:inherit;font-size:14px;padding:6px 10px;border:1px solid #bbb;border-radius:4px;background:#fff;cursor:pointer}
+#undo{position:fixed;right:16px;bottom:16px;background:#222;color:#fff;border-color:#222;padding:10px 16px}
+#undo:disabled{opacity:.4}
+</style>
+</head>
+<body>
+<main>
+  <h1>買い物リスト</h1>
+  <div class="bar"><button id="sort">名前順に並べ替え</button></div>
+  <ul id="list"></ul>
+</main>
+<button id="undo" disabled>元に戻す</button>
+<script>
+{
+  let items = ['牛乳', '卵', 'パン', 'りんご', 'コーヒー'];
+  const history = [];
+  const list = document.getElementById('list');
+  const undoBtn = document.getElementById('undo');
+
+  function change(next){ history.push(items.slice()); items = next; draw(); }
+
+  function draw(){
+    const before = new Map([...list.children].map(li => [li.dataset.name, li.getBoundingClientRect().top]));
+    list.innerHTML = '';
+    for (const name of items){
+      const li = document.createElement('li'); li.dataset.name = name;
+      const label = document.createElement('span'); label.textContent = name; li.append(label);
+      for (const [text, fn] of [['上へ', up], ['下へ', down], ['削除', remove]]){
+        const b = document.createElement('button'); b.textContent = text; b.onclick = () => fn(name); li.append(b);
+      }
+      list.append(li);
+    }
+    undoBtn.disabled = !history.length;
+    // Slide each row from its old position to the new one.
+    for (const li of list.children){
+      const old = before.get(li.dataset.name); if (old === undefined) continue;
+      const dy = old - li.getBoundingClientRect().top;
+      if (dy && li.animate) li.animate([{transform:`translateY(${dy}px)`},{transform:'none'}], {duration:250, easing:'ease-out'});
+    }
+  }
+  function up(name){ const i = items.indexOf(name); if (i <= 0) return; const n = items.slice(); [n[i-1], n[i]] = [n[i], n[i-1]]; change(n); }
+  function down(name){ const i = items.indexOf(name); if (i < 0 || i >= items.length-1) return; const n = items.slice(); [n[i+1], n[i]] = [n[i], n[i+1]]; change(n); }
+  function remove(name){ change(items.filter(x => x !== name)); }
+  document.getElementById('sort').onclick = () => change(items.slice().sort((a, b) => a.localeCompare(b, 'ja')));
+  undoBtn.onclick = () => { if (!history.length) return; items = history.pop(); draw(); };
+  draw();
+}
+</script>
+</body>
+</html>
