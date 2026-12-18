@@ -1,1 +1,0 @@
-{"id":"chk-0001","decision":"dec-0001","input":{"id":"007","name":"Bolt","qty":"12"},"field":"id","expected":"007","method":"node convert.js で id 列を比べる","by":"fyuuki0jp","at":"2026-12-18T15:04:00+09:00"}
