@@ -75,5 +75,9 @@
     "baseCommit": "c629d1d4764569a989b31a21ca02e26329022f09"
   },
   "by": "fyuuki0jp",
-  "at": "2026-12-18T15:06:00+09:00"
+  "at": "2026-12-18T15:06:00+09:00",
+  "issue": {
+    "number": 1,
+    "url": "https://github.com/fyuuki0jp/ito-trial-impl/issues/1"
+  }
 }
