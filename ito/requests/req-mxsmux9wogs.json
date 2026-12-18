@@ -255,5 +255,9 @@
     "implRepo": "fyuuki0jp/ito-trial-impl"
   },
   "by": "fyuuki0jp",
-  "at": "2026-12-18T06:54:34.484Z"
+  "at": "2026-12-18T06:54:34.484Z",
+  "issue": {
+    "number": 3,
+    "url": "https://github.com/fyuuki0jp/ito-trial-impl/issues/3"
+  }
 }
