@@ -1,0 +1,92 @@
+{
+  "id": "res-mxsmziviefy",
+  "check": "chk-mxsmu4g0p56",
+  "request": "req-mxsmux9wogs",
+  "target": {
+    "kind": "実装案",
+    "repo": "fyuuki0jp/ito-trial-impl",
+    "branch": "impl/issue-3-undo-sort-order",
+    "path": "shopping-list/index.html",
+    "commit": "44bc5758b1d7632543c4a8498f709e446cb7ca0a"
+  },
+  "cases": [
+    {
+      "initial": [
+        "牛乳",
+        "パン",
+        "卵",
+        "りんご",
+        "コーヒー"
+      ],
+      "expected": [
+        "牛乳",
+        "パン",
+        "卵",
+        "りんご",
+        "コーヒー"
+      ],
+      "actual": [
+        "牛乳",
+        "パン",
+        "卵",
+        "りんご",
+        "コーヒー"
+      ],
+      "status": "成功",
+      "why": ""
+    },
+    {
+      "initial": [
+        "コーヒー",
+        "りんご",
+        "卵",
+        "パン",
+        "牛乳"
+      ],
+      "expected": [
+        "コーヒー",
+        "りんご",
+        "卵",
+        "パン",
+        "牛乳"
+      ],
+      "actual": [
+        "コーヒー",
+        "りんご",
+        "卵",
+        "パン",
+        "牛乳"
+      ],
+      "status": "成功",
+      "why": ""
+    },
+    {
+      "initial": [
+        "パン",
+        "卵",
+        "りんご",
+        "コーヒー",
+        "牛乳"
+      ],
+      "expected": [
+        "パン",
+        "卵",
+        "りんご",
+        "コーヒー",
+        "牛乳"
+      ],
+      "actual": [
+        "パン",
+        "卵",
+        "りんご",
+        "コーヒー",
+        "牛乳"
+      ],
+      "status": "成功",
+      "why": ""
+    }
+  ],
+  "status": "成功",
+  "by": "fyuuki0jp",
+  "at": "2026-12-18T06:58:09.102Z"
+}
