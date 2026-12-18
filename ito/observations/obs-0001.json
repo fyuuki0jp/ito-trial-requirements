@@ -1,0 +1,1 @@
+{"id":"obs-0001","text":"照合に使うので、先頭のゼロも必要","refs":[{"object":"run-0001","row":"r1","col":"in_id","commit":"63de7a0d5436b1cf09054042716358004c97d7b8","value":"007"},{"object":"run-0001","row":"r1","col":"out_id","commit":"63de7a0d5436b1cf09054042716358004c97d7b8","value":7}],"by":"fyuuki0jp","at":"2026-12-18T15:00:00+09:00"}
