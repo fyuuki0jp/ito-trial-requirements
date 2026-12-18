@@ -1,0 +1,1 @@
+{"id":"dec-0002","state":"採用","condition":"数量は数値として出力する","reason":"集計に使う","refs":[{"object":"run-0001","row":"r1","col":"out_qty","commit":"63de7a0d5436b1cf09054042716358004c97d7b8","value":12}],"evidence":[],"by":"fyuuki0jp","at":"2026-12-18T15:03:00+09:00"}
