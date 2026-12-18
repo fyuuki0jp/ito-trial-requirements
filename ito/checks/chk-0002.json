@@ -1,0 +1,1 @@
+{"id":"chk-0002","decision":"dec-0002","input":{"id":"007","name":"Bolt","qty":"12"},"field":"qty","expected":12,"method":"node convert.js で qty 列が数値か比べる","by":"fyuuki0jp","at":"2026-12-18T15:05:00+09:00"}
