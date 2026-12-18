@@ -2,11 +2,57 @@
   "id": "run-0001",
   "kind": "table",
   "name": "変換の実行記録",
-  "source": {"repo": "fyuuki0jp/ito-trial-impl", "commit": "c629d1d4764569a989b31a21ca02e26329022f09", "command": "node convert.js data/items.csv", "at": "2026-12-18T14:50:00+09:00"},
-  "columns": [{"id": "in_id", "name": "入力 id"}, {"id": "out_id", "name": "出力 id"}, {"id": "in_qty", "name": "入力 qty"}, {"id": "out_qty", "name": "出力 qty"}],
+  "source": {
+    "repo": "fyuuki0jp/ito-trial-impl",
+    "commit": "c629d1d4764569a989b31a21ca02e26329022f09",
+    "command": "node convert.js data/items.csv",
+    "at": "2026-12-18T14:50:00+09:00"
+  },
+  "columns": [
+    {
+      "id": "in_id",
+      "name": "入力 id"
+    },
+    {
+      "id": "out_id",
+      "name": "出力 id"
+    },
+    {
+      "id": "in_qty",
+      "name": "入力 qty"
+    },
+    {
+      "id": "out_qty",
+      "name": "出力 qty"
+    }
+  ],
   "rows": [
-    {"id": "r1", "cells": {"in_id": "007", "out_id": 7, "in_qty": "12", "out_qty": 12}},
-    {"id": "r2", "cells": {"in_id": "120", "out_id": 120, "in_qty": "5", "out_qty": 5}},
-    {"id": "r3", "cells": {"in_id": "0042", "out_id": 42, "in_qty": "30", "out_qty": 30}}
+    {
+      "id": "r1",
+      "cells": {
+        "in_id": "007",
+        "out_id": 7,
+        "in_qty": "12",
+        "out_qty": 12
+      }
+    },
+    {
+      "id": "r2",
+      "cells": {
+        "in_id": "120",
+        "out_id": 120,
+        "in_qty": "5",
+        "out_qty": 5
+      }
+    },
+    {
+      "id": "r3",
+      "cells": {
+        "in_id": "0042",
+        "out_id": 42,
+        "in_qty": "30",
+        "out_qty": 30
+      }
+    }
   ]
 }
