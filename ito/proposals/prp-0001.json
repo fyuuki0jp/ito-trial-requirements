@@ -1,0 +1,49 @@
+{
+  "id": "prp-0001",
+  "title": "入力 CSV に境界例を足す",
+  "author": "Claude Code",
+  "scope": [
+    {
+      "object": "items-csv"
+    }
+  ],
+  "changes": [
+    {
+      "id": "c1",
+      "op": "addRow",
+      "object": "items-csv",
+      "row": "r4",
+      "cells": {
+        "id": " 007",
+        "name": "Bolt",
+        "qty": "3"
+      },
+      "reason": "先頭に空白がある id を境界例として足す",
+      "before": null
+    },
+    {
+      "id": "c2",
+      "op": "addRow",
+      "object": "items-csv",
+      "row": "r5",
+      "cells": {
+        "id": "000",
+        "name": "Spacer",
+        "qty": "0"
+      },
+      "reason": "ゼロだけの id と数量 0 を足す",
+      "before": null
+    },
+    {
+      "id": "c3",
+      "op": "setCell",
+      "object": "run-0001",
+      "row": "r1",
+      "col": "out_id",
+      "after": "007",
+      "reason": "実行記録の出力を期待値に合わせる",
+      "before": 7
+    }
+  ],
+  "at": "2026-12-18T05:54:33.749Z"
+}
