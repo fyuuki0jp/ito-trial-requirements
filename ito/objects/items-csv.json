@@ -45,22 +45,6 @@
         "name": "Washer",
         "qty": "30"
       }
-    },
-    {
-      "id": "r4",
-      "cells": {
-        "id": " 007",
-        "name": "Bolt",
-        "qty": "3"
-      }
-    },
-    {
-      "id": "r5",
-      "cells": {
-        "id": "000",
-        "name": "Spacer",
-        "qty": "0"
-      }
     }
   ]
 }
