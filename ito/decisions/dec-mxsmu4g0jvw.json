@@ -1,0 +1,59 @@
+{
+  "id": "dec-mxsmu4g0jvw",
+  "aspect": "操作の位置",
+  "state": "任せる",
+  "text": "試作では右下に置いた。製品での位置は任せる（右下以外でも受け入れる）",
+  "scope": "",
+  "conditions": [
+    {
+      "text": "取り消しの条件は操作の名前と結果だけで定め、画面上の置き場所は定めない。",
+      "source": "推測",
+      "status": "残す",
+      "by": "Claude"
+    },
+    {
+      "text": "取り消し操作をどこに置いても、どの手段で呼び出しても、戻る先の順序は同じになる。",
+      "source": "推測",
+      "status": "残す",
+      "by": "Claude"
+    }
+  ],
+  "ref": {
+    "trace": "trace-mxsms6pi3o2",
+    "from": 1,
+    "to": 3,
+    "object": {
+      "repo": "fyuuki0jp/ito-trial-requirements",
+      "path": "ito/objects/shopping-list.html",
+      "name": "shopping-list",
+      "blob": "2c8e1a6a4fdf42a4ab1806e577beb8a06ec88487",
+      "commit": "19fcb3479ccd6e56f669734ecde8783114ea370d"
+    }
+  },
+  "example": {
+    "before": [
+      "牛乳",
+      "パン",
+      "卵",
+      "りんご",
+      "コーヒー"
+    ],
+    "steps": [
+      {
+        "name": "名前順に並べ替え"
+      },
+      {
+        "name": "元に戻す"
+      }
+    ],
+    "after": [
+      "牛乳",
+      "パン",
+      "卵",
+      "りんご",
+      "コーヒー"
+    ]
+  },
+  "by": "fyuuki0jp",
+  "at": "2026-12-18T06:53:57.120Z"
+}

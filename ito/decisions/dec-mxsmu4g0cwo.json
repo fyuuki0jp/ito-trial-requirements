@@ -1,0 +1,53 @@
+{
+  "id": "dec-mxsmu4g0cwo",
+  "aspect": "動き",
+  "state": "見送り",
+  "text": "たまたま試作にアニメーションが入っていた。仕様として扱わない",
+  "scope": "",
+  "conditions": [
+    {
+      "text": "並べ替えと「元に戻す」で項目が移動するとき、移動の演出の完了を待たずに最終の順序が確定し、演出中に次の操作をしても順序が壊れない。",
+      "source": "推測",
+      "status": "残す",
+      "by": "Claude"
+    }
+  ],
+  "ref": {
+    "trace": "trace-mxsms6pi3o2",
+    "from": 1,
+    "to": 3,
+    "object": {
+      "repo": "fyuuki0jp/ito-trial-requirements",
+      "path": "ito/objects/shopping-list.html",
+      "name": "shopping-list",
+      "blob": "2c8e1a6a4fdf42a4ab1806e577beb8a06ec88487",
+      "commit": "19fcb3479ccd6e56f669734ecde8783114ea370d"
+    }
+  },
+  "example": {
+    "before": [
+      "牛乳",
+      "パン",
+      "卵",
+      "りんご",
+      "コーヒー"
+    ],
+    "steps": [
+      {
+        "name": "名前順に並べ替え"
+      },
+      {
+        "name": "元に戻す"
+      }
+    ],
+    "after": [
+      "牛乳",
+      "パン",
+      "卵",
+      "りんご",
+      "コーヒー"
+    ]
+  },
+  "by": "fyuuki0jp",
+  "at": "2026-12-18T06:53:57.120Z"
+}

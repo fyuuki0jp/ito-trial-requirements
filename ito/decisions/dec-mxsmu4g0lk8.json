@@ -1,0 +1,65 @@
+{
+  "id": "dec-mxsmu4g0lk8",
+  "aspect": "順序",
+  "state": "採用",
+  "text": "取り消した後の順序が操作直前と一致する",
+  "scope": "別の初期順序でも",
+  "conditions": [
+    {
+      "text": "並べ替えの直後に「元に戻す」を1回実行すると、一覧は並べ替え直前の順序と完全に一致する。",
+      "source": "記録",
+      "status": "残す",
+      "by": "Claude"
+    },
+    {
+      "text": "並べ替えと「元に戻す」は順序だけを変え、項目の追加・削除・重複を起こさない。",
+      "source": "記録",
+      "status": "残す",
+      "by": "Claude"
+    },
+    {
+      "text": "名前順は表記の文字種(かな・漢字)によらず読みの順で並べる。記録では漢字表記の項目がかな表記の項目の後ろに並んでおり、読みの順になっていない。",
+      "source": "推測",
+      "status": "退けた",
+      "by": "Claude"
+    }
+  ],
+  "ref": {
+    "trace": "trace-mxsms6pi3o2",
+    "from": 1,
+    "to": 3,
+    "object": {
+      "repo": "fyuuki0jp/ito-trial-requirements",
+      "path": "ito/objects/shopping-list.html",
+      "name": "shopping-list",
+      "blob": "2c8e1a6a4fdf42a4ab1806e577beb8a06ec88487",
+      "commit": "19fcb3479ccd6e56f669734ecde8783114ea370d"
+    }
+  },
+  "example": {
+    "before": [
+      "牛乳",
+      "パン",
+      "卵",
+      "りんご",
+      "コーヒー"
+    ],
+    "steps": [
+      {
+        "name": "名前順に並べ替え"
+      },
+      {
+        "name": "元に戻す"
+      }
+    ],
+    "after": [
+      "牛乳",
+      "パン",
+      "卵",
+      "りんご",
+      "コーヒー"
+    ]
+  },
+  "by": "fyuuki0jp",
+  "at": "2026-12-18T06:53:57.120Z"
+}
