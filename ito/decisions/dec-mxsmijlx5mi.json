@@ -1,0 +1,53 @@
+{
+  "id": "dec-mxsmijlx5mi",
+  "aspect": "操作の位置",
+  "state": "任せる",
+  "text": "試作では右下に置いた。製品での位置は任せる（右下以外でも受け入れる）",
+  "scope": "",
+  "conditions": [
+    {
+      "text": "取り消し操作の置き場所（ボタン位置やショートカットなど）は条件に含めず、どこから実行しても元の並びに戻ることだけを求める。",
+      "source": "推測",
+      "status": "残す",
+      "by": "Claude"
+    }
+  ],
+  "ref": {
+    "trace": "trace-mxsmgn26sai",
+    "from": 1,
+    "to": 3,
+    "object": {
+      "repo": "fyuuki0jp/ito-trial-requirements",
+      "path": "ito/objects/shopping-list.html",
+      "name": "shopping-list",
+      "blob": "2c8e1a6a4fdf42a4ab1806e577beb8a06ec88487",
+      "commit": "6cf964747d7f12f6ad2e1d65cd330f517a13196b"
+    }
+  },
+  "example": {
+    "before": [
+      "牛乳",
+      "パン",
+      "卵",
+      "りんご",
+      "コーヒー"
+    ],
+    "steps": [
+      {
+        "name": "名前順に並べ替え"
+      },
+      {
+        "name": "元に戻す"
+      }
+    ],
+    "after": [
+      "牛乳",
+      "パン",
+      "卵",
+      "りんご",
+      "コーヒー"
+    ]
+  },
+  "by": "fyuuki0jp",
+  "at": "2026-12-18T06:44:56.901Z"
+}
