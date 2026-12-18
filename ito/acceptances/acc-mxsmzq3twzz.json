@@ -1,0 +1,14 @@
+{
+  "id": "acc-mxsmzq3twzz",
+  "request": "req-mxsmux9wogs",
+  "repo": "fyuuki0jp/ito-trial-impl",
+  "branch": "impl/issue-3-undo-sort-order",
+  "path": "shopping-list/index.html",
+  "commit": "44bc5758b1d7632543c4a8498f709e446cb7ca0a",
+  "status": "成功",
+  "results": [
+    "res-mxsmziviefy"
+  ],
+  "by": "fyuuki0jp",
+  "at": "2026-12-18T06:58:18.473Z"
+}
