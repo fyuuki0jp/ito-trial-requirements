@@ -1,0 +1,47 @@
+{
+  "v": 2,
+  "id": "dec-sleep-timer-2",
+  "about": "約束",
+  "text": "取り消して入れ直したら、はじめの時刻が来ても再生は止まらない。",
+  "state": "守る",
+  "why": "",
+  "basis": [
+    {
+      "kind": "本人",
+      "text": "取り消して入れ直したら、はじめの時刻が来ても再生は止まらない、を守ることに選んだ。",
+      "path": "ito/sources/sleep-timer/request.md",
+      "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+      "at": "【守ること】の 2"
+    },
+    {
+      "kind": "見た",
+      "text": "モデルの今の動きでは、取り消して入れ直したあとに前のタイマーの通知が届くと、再生が止まった。",
+      "path": "ito/sources/sleep-timer/check_model_result.txt",
+      "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+      "at": "今の動き（stale.cfg）の、例「取り消して入れ直し」"
+    },
+    {
+      "kind": "見た",
+      "text": "モデルの直した案では、前のタイマーの通知が届いても再生が続き、今のタイマーの通知で止まった。",
+      "path": "ito/sources/sleep-timer/check_model_result.txt",
+      "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+      "at": "直した案（current.cfg）の、例「取り消して入れ直し」"
+    },
+    {
+      "kind": "推測",
+      "text": "モデルで見たのは、タイマーを 2 回セットするまで。2 回以上入れ直しても同じように守る、と読んだ。",
+      "path": "ito/sources/sleep-timer/request.md",
+      "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+      "at": "【確かめたこと】の 3 つ目"
+    }
+  ],
+  "applies": "",
+  "check": {
+    "how": "人",
+    "does": "アプリ本体で、セットし、取り消して入れ直す。はじめの時刻に再生が続き、新しい時刻に止まるかを見る。",
+    "not": "はじめの時刻に、前のタイマーの通知が実際に届いたか。通知が遅れたり、届かなかったりしたときの動き。"
+  },
+  "replaces": null,
+  "by": "fyuuki0jp",
+  "when": "2026-12-22T04:22:30Z"
+}

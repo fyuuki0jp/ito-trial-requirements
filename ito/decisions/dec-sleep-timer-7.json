@@ -1,0 +1,22 @@
+{
+  "v": 2,
+  "id": "dec-sleep-timer-7",
+  "about": "調べること",
+  "text": "通知が遅れたり、届かなかったりしたとき、再生がどうなるか。",
+  "state": "未回答",
+  "why": "",
+  "basis": [
+    {
+      "kind": "本人",
+      "text": "通知が遅れたり、届かなかったりしたときの動きは、まだ確かめていない。",
+      "path": "ito/sources/sleep-timer/request.md",
+      "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+      "at": "【まだ確かめていないこと】の 2 つ目"
+    }
+  ],
+  "applies": "",
+  "check": null,
+  "replaces": null,
+  "by": "fyuuki0jp",
+  "when": "2026-12-22T04:22:30Z"
+}

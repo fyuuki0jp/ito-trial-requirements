@@ -1,0 +1,29 @@
+{
+  "v": 2,
+  "id": "dec-sleep-timer-5",
+  "about": "約束",
+  "text": "前の時刻で再生が止まらないようにする直し方。",
+  "state": "任せる",
+  "why": "",
+  "basis": [
+    {
+      "kind": "本人",
+      "text": "直し方は、実装側で選んでよい。",
+      "path": "ito/sources/sleep-timer/request.md",
+      "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+      "at": "【確かめたこと】の 2 つ目"
+    },
+    {
+      "kind": "見た",
+      "text": "モデルでは、今のタイマーの通知のときだけ止めるようにすると、前のタイマーの通知では止まらなくなった。",
+      "path": "ito/sources/sleep-timer/check_model_result.txt",
+      "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+      "at": "直した案（current.cfg）の、OnlyCurrentStops と R-03 の行"
+    }
+  ],
+  "applies": "",
+  "check": null,
+  "replaces": null,
+  "by": "fyuuki0jp",
+  "when": "2026-12-22T04:22:30Z"
+}

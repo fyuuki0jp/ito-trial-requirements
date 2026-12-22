@@ -1,0 +1,40 @@
+{
+  "v": 2,
+  "id": "dec-sleep-timer-3",
+  "about": "約束",
+  "text": "今のタイマーの通知が届いたら、再生が止まる。",
+  "state": "守る",
+  "why": "",
+  "basis": [
+    {
+      "kind": "本人",
+      "text": "判定表にもあることとして挙げ、確かめ方にも入れた。守ると明記はしていない。",
+      "path": "ito/sources/sleep-timer/request.md",
+      "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+      "at": "【判定表にもあること】の 1 つ目と、【確かめ方】の 3 つ目"
+    },
+    {
+      "kind": "見た",
+      "text": "判定表では、有効なタイマーと同じタイマーの通知が届くと、再生は停止になる。",
+      "path": "ito/sources/sleep-timer/rules.csv",
+      "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+      "at": "R-02 の行の playback_after"
+    },
+    {
+      "kind": "見た",
+      "text": "モデルでは、今の動きでも直した案でも、今のタイマーの通知が届くと再生が止まった。",
+      "path": "ito/sources/sleep-timer/check_model_result.txt",
+      "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+      "at": "今の動きと直した案の、R-02 の行と、例「セットしたまま」"
+    }
+  ],
+  "applies": "",
+  "check": {
+    "how": "人",
+    "does": "アプリ本体で、セットしたままにする。その時刻に再生が止まるかを見る。",
+    "not": "通知が遅れたり、届かなかったりしたときの動き。"
+  },
+  "replaces": null,
+  "by": "fyuuki0jp",
+  "when": "2026-12-22T04:22:30Z"
+}

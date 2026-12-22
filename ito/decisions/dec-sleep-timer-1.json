@@ -1,0 +1,47 @@
+{
+  "v": 2,
+  "id": "dec-sleep-timer-1",
+  "about": "約束",
+  "text": "延長したら、延長前の時刻が来ても再生は止まらない。",
+  "state": "守る",
+  "why": "寝る前にスリープタイマーを延長しても、延長前の時刻で再生が止まることがある。",
+  "basis": [
+    {
+      "kind": "本人",
+      "text": "延長したら、延長前の時刻が来ても再生は止まらない、を守ることに選んだ。",
+      "path": "ito/sources/sleep-timer/request.md",
+      "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+      "at": "【守ること】の 1"
+    },
+    {
+      "kind": "見た",
+      "text": "モデルの今の動きでは、延長したあとに前のタイマーの通知が届くと、再生が止まった。",
+      "path": "ito/sources/sleep-timer/check_model_result.txt",
+      "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+      "at": "今の動き（stale.cfg）の、例「延長」"
+    },
+    {
+      "kind": "見た",
+      "text": "モデルの直した案では、前のタイマーの通知が届いても再生が続き、今のタイマーの通知で止まった。",
+      "path": "ito/sources/sleep-timer/check_model_result.txt",
+      "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+      "at": "直した案（current.cfg）の、例「延長」"
+    },
+    {
+      "kind": "推測",
+      "text": "モデルで見たのは、タイマーを 2 回セットするまで。2 回以上延長しても同じように守る、と読んだ。",
+      "path": "ito/sources/sleep-timer/request.md",
+      "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+      "at": "【確かめたこと】の 3 つ目"
+    }
+  ],
+  "applies": "",
+  "check": {
+    "how": "人",
+    "does": "アプリ本体で、セットして延長する。延長前の時刻に再生が続き、延長後の時刻に止まるかを見る。",
+    "not": "延長前の時刻に、前のタイマーの通知が実際に届いたか。通知が遅れたり、届かなかったりしたときの動き。"
+  },
+  "replaces": null,
+  "by": "fyuuki0jp",
+  "when": "2026-12-22T04:22:30Z"
+}
