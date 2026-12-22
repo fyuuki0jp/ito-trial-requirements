@@ -1,0 +1,36 @@
+{
+  "v": 2,
+  "id": "dec-order-csv-convert-1",
+  "about": "作るか",
+  "text": "注文 CSV の変換（convert.mjs）を直す。",
+  "state": "あとで",
+  "why": "「店舗が見つからない」という照合エラーが出ているが、変換で値が数になることが原因かは確かめていない。本部に質問を送り、答えを待つ。",
+  "basis": [
+    {
+      "kind": "本人",
+      "text": "本部の答えが来るまで直さない。実装の依頼もまだ作らない。",
+      "path": "ito/sources/order-csv-convert/request.md",
+      "commit": "58f24297bf8c6b0c1f1a8dbd1b39ca576480cf03",
+      "at": "1 行目と、続く段落の 1 文目と 3 文目"
+    },
+    {
+      "kind": "本人",
+      "text": "答えが来るまで、007 は 7、0600001 は 600001 のまま送る。",
+      "path": "ito/sources/order-csv-convert/request.md",
+      "commit": "58f24297bf8c6b0c1f1a8dbd1b39ca576480cf03",
+      "at": "「直すなら守ること」の前の段落の最後の文"
+    },
+    {
+      "kind": "見た",
+      "text": "今の convert.mjs で orders.csv を変換すると、店舗コード 007 は 7、郵便番号 0600001 は 600001 になった。",
+      "path": "ito/sources/order-csv-convert/convert_result.txt",
+      "commit": "58f24297bf8c6b0c1f1a8dbd1b39ca576480cf03",
+      "at": "出力の 1 件目（りんご）の store_code と postal_code"
+    }
+  ],
+  "applies": "本部の答えが来るまで。",
+  "check": null,
+  "replaces": null,
+  "by": "fyuuki0jp",
+  "when": "2026-12-22T05:05:07Z"
+}
