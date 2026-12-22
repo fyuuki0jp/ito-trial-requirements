@@ -1,0 +1,215 @@
+{
+  "v": 2,
+  "id": "req-sleep-timer-1",
+  "title": "スリープタイマーを延長したり入れ直したりしたとき、前の時刻で再生が止まらないようにする",
+  "spec_commit": "7cadcf5ee8f927b1ab83a64a4ea032709076ff22",
+  "decisions": [
+    {
+      "v": 2,
+      "id": "dec-sleep-timer-1",
+      "about": "約束",
+      "text": "延長したら、延長前の時刻が来ても再生は止まらない。",
+      "state": "守る",
+      "why": "寝る前にスリープタイマーを延長しても、延長前の時刻で再生が止まることがある。",
+      "basis": [
+        {
+          "kind": "本人",
+          "text": "延長したら、延長前の時刻が来ても再生は止まらない、を守ることに選んだ。",
+          "path": "ito/sources/sleep-timer/request.md",
+          "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+          "at": "【守ること】の 1"
+        },
+        {
+          "kind": "見た",
+          "text": "モデルの今の動きでは、延長したあとに前のタイマーの通知が届くと、再生が止まった。",
+          "path": "ito/sources/sleep-timer/check_model_result.txt",
+          "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+          "at": "今の動き（stale.cfg）の、例「延長」"
+        },
+        {
+          "kind": "見た",
+          "text": "モデルの直した案では、前のタイマーの通知が届いても再生が続き、今のタイマーの通知で止まった。",
+          "path": "ito/sources/sleep-timer/check_model_result.txt",
+          "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+          "at": "直した案（current.cfg）の、例「延長」"
+        },
+        {
+          "kind": "推測",
+          "text": "モデルで見たのは、タイマーを 2 回セットするまで。2 回以上延長しても同じように守る、と読んだ。",
+          "path": "ito/sources/sleep-timer/request.md",
+          "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+          "at": "【確かめたこと】の 3 つ目"
+        }
+      ],
+      "applies": "",
+      "check": {
+        "how": "人",
+        "does": "アプリ本体で、セットして延長する。延長前の時刻に再生が続き、延長後の時刻に止まるかを見る。",
+        "not": "延長前の時刻に、前のタイマーの通知が実際に届いたか。通知が遅れたり、届かなかったりしたときの動き。"
+      },
+      "replaces": null,
+      "by": "fyuuki0jp",
+      "when": "2026-12-22T04:22:30Z"
+    },
+    {
+      "v": 2,
+      "id": "dec-sleep-timer-2",
+      "about": "約束",
+      "text": "取り消して入れ直したら、はじめの時刻が来ても再生は止まらない。",
+      "state": "守る",
+      "why": "",
+      "basis": [
+        {
+          "kind": "本人",
+          "text": "取り消して入れ直したら、はじめの時刻が来ても再生は止まらない、を守ることに選んだ。",
+          "path": "ito/sources/sleep-timer/request.md",
+          "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+          "at": "【守ること】の 2"
+        },
+        {
+          "kind": "見た",
+          "text": "モデルの今の動きでは、取り消して入れ直したあとに前のタイマーの通知が届くと、再生が止まった。",
+          "path": "ito/sources/sleep-timer/check_model_result.txt",
+          "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+          "at": "今の動き（stale.cfg）の、例「取り消して入れ直し」"
+        },
+        {
+          "kind": "見た",
+          "text": "モデルの直した案では、前のタイマーの通知が届いても再生が続き、今のタイマーの通知で止まった。",
+          "path": "ito/sources/sleep-timer/check_model_result.txt",
+          "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+          "at": "直した案（current.cfg）の、例「取り消して入れ直し」"
+        },
+        {
+          "kind": "推測",
+          "text": "モデルで見たのは、タイマーを 2 回セットするまで。2 回以上入れ直しても同じように守る、と読んだ。",
+          "path": "ito/sources/sleep-timer/request.md",
+          "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+          "at": "【確かめたこと】の 3 つ目"
+        }
+      ],
+      "applies": "",
+      "check": {
+        "how": "人",
+        "does": "アプリ本体で、セットし、取り消して入れ直す。はじめの時刻に再生が続き、新しい時刻に止まるかを見る。",
+        "not": "はじめの時刻に、前のタイマーの通知が実際に届いたか。通知が遅れたり、届かなかったりしたときの動き。"
+      },
+      "replaces": null,
+      "by": "fyuuki0jp",
+      "when": "2026-12-22T04:22:30Z"
+    },
+    {
+      "v": 2,
+      "id": "dec-sleep-timer-3",
+      "about": "約束",
+      "text": "今のタイマーの通知が届いたら、再生が止まる。",
+      "state": "守る",
+      "why": "",
+      "basis": [
+        {
+          "kind": "本人",
+          "text": "判定表にもあることとして挙げ、確かめ方にも入れた。守ると明記はしていない。",
+          "path": "ito/sources/sleep-timer/request.md",
+          "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+          "at": "【判定表にもあること】の 1 つ目と、【確かめ方】の 3 つ目"
+        },
+        {
+          "kind": "見た",
+          "text": "判定表では、有効なタイマーと同じタイマーの通知が届くと、再生は停止になる。",
+          "path": "ito/sources/sleep-timer/rules.csv",
+          "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+          "at": "R-02 の行の playback_after"
+        },
+        {
+          "kind": "見た",
+          "text": "モデルでは、今の動きでも直した案でも、今のタイマーの通知が届くと再生が止まった。",
+          "path": "ito/sources/sleep-timer/check_model_result.txt",
+          "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+          "at": "今の動きと直した案の、R-02 の行と、例「セットしたまま」"
+        }
+      ],
+      "applies": "",
+      "check": {
+        "how": "人",
+        "does": "アプリ本体で、セットしたままにする。その時刻に再生が止まるかを見る。",
+        "not": "通知が遅れたり、届かなかったりしたときの動き。"
+      },
+      "replaces": null,
+      "by": "fyuuki0jp",
+      "when": "2026-12-22T04:22:30Z"
+    },
+    {
+      "v": 2,
+      "id": "dec-sleep-timer-4",
+      "about": "約束",
+      "text": "有効なタイマーが無いとき、通知が届いても再生は続く。",
+      "state": "守る",
+      "why": "",
+      "basis": [
+        {
+          "kind": "本人",
+          "text": "判定表にもあることとして挙げ、確かめ方にも入れた。守ると明記はしていない。",
+          "path": "ito/sources/sleep-timer/request.md",
+          "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+          "at": "【判定表にもあること】の 2 つ目と、【確かめ方】の 3 つ目"
+        },
+        {
+          "kind": "見た",
+          "text": "判定表では、有効なタイマーが無いときに通知が届いても、再生は続く。",
+          "path": "ito/sources/sleep-timer/rules.csv",
+          "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+          "at": "R-01 の行の playback_after"
+        },
+        {
+          "kind": "見た",
+          "text": "モデルでは、今の動きでも直した案でも、取り消したあとに通知が届いても再生が続いた。",
+          "path": "ito/sources/sleep-timer/check_model_result.txt",
+          "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+          "at": "今の動きと直した案の、R-01 の行と、例「取り消したまま」"
+        }
+      ],
+      "applies": "",
+      "check": {
+        "how": "人",
+        "does": "アプリ本体で、セットして取り消したままにする。セットした時刻に再生が続くかを見る。",
+        "not": "セットした時刻に、取り消したタイマーの通知が実際に届いたか。通知が遅れたり、届かなかったりしたときの動き。"
+      },
+      "replaces": null,
+      "by": "fyuuki0jp",
+      "when": "2026-12-22T04:22:30Z"
+    },
+    {
+      "v": 2,
+      "id": "dec-sleep-timer-5",
+      "about": "約束",
+      "text": "前の時刻で再生が止まらないようにする直し方。",
+      "state": "任せる",
+      "why": "",
+      "basis": [
+        {
+          "kind": "本人",
+          "text": "直し方は、実装側で選んでよい。",
+          "path": "ito/sources/sleep-timer/request.md",
+          "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+          "at": "【確かめたこと】の 2 つ目"
+        },
+        {
+          "kind": "見た",
+          "text": "モデルでは、今のタイマーの通知のときだけ止めるようにすると、前のタイマーの通知では止まらなくなった。",
+          "path": "ito/sources/sleep-timer/check_model_result.txt",
+          "commit": "73ae4972912c1c3a1257adcbaf0a2983141bcd12",
+          "at": "直した案（current.cfg）の、OnlyCurrentStops と R-03 の行"
+        }
+      ],
+      "applies": "",
+      "check": null,
+      "replaces": null,
+      "by": "fyuuki0jp",
+      "when": "2026-12-22T04:22:30Z"
+    }
+  ],
+  "impl_repo": "fyuuki0jp/ito-trial-impl",
+  "issue": 5,
+  "by": "fyuuki0jp",
+  "when": "2026-12-22T04:22:50Z"
+}
