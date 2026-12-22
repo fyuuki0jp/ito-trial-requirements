@@ -13,7 +13,8 @@ ul{list-style:none;margin:0;padding:0}
 li{display:flex;align-items:center;gap:6px;background:#fff;border:1px solid #ddd;border-radius:6px;padding:8px 10px;margin-bottom:6px}
 li span{flex:1}
 button{font:inherit;font-size:14px;padding:6px 10px;border:1px solid #bbb;border-radius:4px;background:#fff;cursor:pointer}
-#undo{position:fixed;right:16px;bottom:16px;background:#222;color:#fff;border-color:#222;padding:10px 16px}
+footer{position:fixed;left:0;right:0;bottom:0;background:#fafafa;border-top:1px solid #ddd;padding:10px 16px;display:flex;justify-content:flex-end}
+#undo{background:#222;color:#fff;border-color:#222;padding:10px 16px}
 #undo:disabled{opacity:.4}
 </style>
 </head>
@@ -23,7 +24,7 @@ button{font:inherit;font-size:14px;padding:6px 10px;border:1px solid #bbb;border
   <div class="bar"><button id="sort">名前順に並べ替え</button></div>
   <ul id="list"></ul>
 </main>
-<button id="undo" disabled>元に戻す</button>
+<footer><button id="undo" disabled>元に戻す</button></footer>
 <script>
 {
   let items = ['牛乳', '卵', 'パン', 'りんご', 'コーヒー'];
