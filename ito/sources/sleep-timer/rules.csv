@@ -1,0 +1,4 @@
+rule_id,event,has_active,id_relation,playback_after,reservation_after,acceptance_ids
+R-01,expire,false,not_applicable,playing,none,AC-01
+R-02,expire,true,equal,stopped,none,AC-02|AC-03
+R-03,expire,true,different,playing,keep,AC-03
