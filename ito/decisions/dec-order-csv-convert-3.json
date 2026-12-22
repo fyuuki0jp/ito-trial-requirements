@@ -1,0 +1,29 @@
+{
+  "v": 2,
+  "id": "dec-order-csv-convert-3",
+  "about": "約束",
+  "text": "注文 CSV を変換すると、郵便番号は、CSV に書いてある文字のまま送られる。",
+  "state": "守る",
+  "why": "",
+  "basis": [
+    {
+      "kind": "本人",
+      "text": "直すなら、郵便番号は、0 で始まっていても、CSV に書いてある文字のまま送る。",
+      "path": "ito/sources/order-csv-convert/request.md",
+      "commit": "58f24297bf8c6b0c1f1a8dbd1b39ca576480cf03",
+      "at": "「直すなら守ること」の 2 つ目"
+    },
+    {
+      "kind": "見た",
+      "text": "今の convert.mjs では、0600001 は 600001、0010010 は 10010、0900012 は 900012 になった。1500002 と 5300001 は、並びは同じで数になった。",
+      "path": "ito/sources/order-csv-convert/convert_result.txt",
+      "commit": "58f24297bf8c6b0c1f1a8dbd1b39ca576480cf03",
+      "at": "出力の 5 件の postal_code"
+    }
+  ],
+  "applies": "0 で始まる郵便番号にも、ほかの郵便番号にも守る。試したのは、直す前の convert.mjs で orders.csv の 5 行を変換した場合だけ。",
+  "check": null,
+  "replaces": null,
+  "by": "fyuuki0jp",
+  "when": "2026-12-22T05:05:07Z"
+}

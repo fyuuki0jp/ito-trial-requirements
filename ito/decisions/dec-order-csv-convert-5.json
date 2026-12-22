@@ -1,0 +1,29 @@
+{
+  "v": 2,
+  "id": "dec-order-csv-convert-5",
+  "about": "調べること",
+  "text": "「店舗が見つからない」という照合エラーは、convert.mjs が値を数にすることで起きているか。",
+  "state": "未回答",
+  "why": "",
+  "basis": [
+    {
+      "kind": "発言",
+      "text": "fyuuki0jp: 昨日から「店舗が見つからない」という照合エラーが出ている。値が数になることが原因かは確かめていない。",
+      "path": "ito/sources/order-csv-convert/request.md",
+      "commit": "58f24297bf8c6b0c1f1a8dbd1b39ca576480cf03",
+      "at": "「背景」の 1 文目と 3 文目"
+    },
+    {
+      "kind": "資料",
+      "text": "convert.mjs は、空でなく、数として読める値を、どの列でも数にする。",
+      "path": "ito/sources/order-csv-convert/convert.mjs",
+      "commit": "58f24297bf8c6b0c1f1a8dbd1b39ca576480cf03",
+      "at": "3 行目"
+    }
+  ],
+  "applies": "",
+  "check": null,
+  "replaces": null,
+  "by": "fyuuki0jp",
+  "when": "2026-12-22T05:05:07Z"
+}
