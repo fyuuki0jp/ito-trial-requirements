@@ -1,0 +1,48 @@
+{
+  "id": "trace-mxy120mmak3",
+  "object": {
+    "repo": "fyuuki0jp/ito-trial-requirements",
+    "path": "ito/objects/shopping-list.html",
+    "name": "shopping-list",
+    "title": "買い物リスト",
+    "blob": "e5f32a78c232ef6ee8efdd53e57b8eefbdf931b4",
+    "commit": "ec5fbe0916119c3f1957509df3f45978cd6da59a"
+  },
+  "start": {
+    "order": [
+      "牛乳",
+      "卵",
+      "パン",
+      "りんご",
+      "コーヒー"
+    ]
+  },
+  "steps": [
+    {
+      "action": {
+        "name": "名前順に並べ替え"
+      },
+      "order": [
+        "コーヒー",
+        "パン",
+        "りんご",
+        "牛乳",
+        "卵"
+      ]
+    },
+    {
+      "action": {
+        "name": "元に戻す"
+      },
+      "order": [
+        "牛乳",
+        "卵",
+        "パン",
+        "りんご",
+        "コーヒー"
+      ]
+    }
+  ],
+  "by": "fyuuki0jp",
+  "at": "2026-12-22T01:30:50.926Z"
+}

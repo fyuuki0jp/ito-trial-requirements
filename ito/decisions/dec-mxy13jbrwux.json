@@ -1,0 +1,47 @@
+{
+  "id": "dec-mxy13jbrwux",
+  "text": "名前順では、ひらがなとカタカナを区別せず五十音順に並べ、漢字で始まる項目はその後ろに置く",
+  "state": "見送り",
+  "source": "AI",
+  "scope": "",
+  "conditions": [],
+  "ref": {
+    "trace": "trace-mxy120mmak3",
+    "from": 0,
+    "to": 2,
+    "object": {
+      "repo": "fyuuki0jp/ito-trial-requirements",
+      "path": "ito/objects/shopping-list.html",
+      "name": "shopping-list",
+      "title": "買い物リスト",
+      "blob": "e5f32a78c232ef6ee8efdd53e57b8eefbdf931b4",
+      "commit": "ec5fbe0916119c3f1957509df3f45978cd6da59a"
+    }
+  },
+  "example": {
+    "before": [
+      "牛乳",
+      "卵",
+      "パン",
+      "りんご",
+      "コーヒー"
+    ],
+    "steps": [
+      {
+        "name": "名前順に並べ替え"
+      },
+      {
+        "name": "元に戻す"
+      }
+    ],
+    "after": [
+      "牛乳",
+      "卵",
+      "パン",
+      "りんご",
+      "コーヒー"
+    ]
+  },
+  "by": "fyuuki0jp",
+  "at": "2026-12-22T01:32:01.815Z"
+}

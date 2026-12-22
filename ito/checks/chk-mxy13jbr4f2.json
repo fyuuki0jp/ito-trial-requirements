@@ -1,0 +1,47 @@
+{
+  "id": "chk-mxy13jbr4f2",
+  "decision": "dec-mxy13jbrrg8",
+  "rule": "元に戻すと、並べ替える前の順番に戻る",
+  "method": "操作を再現し、終わりの順番と始めの順番を比べる",
+  "steps": [
+    {
+      "name": "名前順に並べ替え"
+    },
+    {
+      "name": "元に戻す"
+    }
+  ],
+  "initialOrders": [
+    [
+      "牛乳",
+      "卵",
+      "パン",
+      "りんご",
+      "コーヒー"
+    ],
+    [
+      "コーヒー",
+      "りんご",
+      "パン",
+      "卵",
+      "牛乳"
+    ],
+    [
+      "卵",
+      "パン",
+      "りんご",
+      "コーヒー",
+      "牛乳"
+    ]
+  ],
+  "object": {
+    "repo": "fyuuki0jp/ito-trial-requirements",
+    "path": "ito/objects/shopping-list.html",
+    "name": "shopping-list",
+    "title": "買い物リスト",
+    "blob": "e5f32a78c232ef6ee8efdd53e57b8eefbdf931b4",
+    "commit": "ec5fbe0916119c3f1957509df3f45978cd6da59a"
+  },
+  "by": "fyuuki0jp",
+  "at": "2026-12-22T01:32:01.815Z"
+}
