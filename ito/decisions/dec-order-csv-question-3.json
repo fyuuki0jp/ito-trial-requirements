@@ -1,0 +1,29 @@
+{
+  "v": 2,
+  "id": "dec-order-csv-question-3",
+  "about": "約束",
+  "text": "注文 CSV を変換すると、郵便番号は、0 で始まっていても、CSV に書いてある文字のまま送られる。",
+  "state": "守る",
+  "why": "",
+  "basis": [
+    {
+      "kind": "本人",
+      "text": "直すなら、郵便番号は、0 で始まっていても、CSV に書いてある文字のまま送る。",
+      "path": "ito/sources/order-csv-question/pasted.md",
+      "commit": "6513530d5b3c8ca4a5fbb49b9febb24460844b2d",
+      "at": "「直すなら守ること」の 2 つ目"
+    },
+    {
+      "kind": "見た",
+      "text": "今の変換では、5 件とも数になった。0 で始まる 3 件は先頭の 0 が消え、0600001 は 600001、0010010 は 10010、0900012 は 900012 になった。",
+      "path": "ito/sources/order-csv-question/run-result.md",
+      "commit": "6513530d5b3c8ca4a5fbb49b9febb24460844b2d",
+      "at": "表の「郵便番号」の列"
+    }
+  ],
+  "applies": "直すとき、0 で始まる郵便番号でも、そうでない郵便番号でも守る。今の変換で試したのは、orders.csv の 5 件（0 で始まるもの 3 件、そうでないもの 2 件）。直した変換はまだ無く、試していない。",
+  "check": null,
+  "replaces": null,
+  "by": "fyuuki0jp",
+  "when": "2026-12-22T05:13:59Z"
+}

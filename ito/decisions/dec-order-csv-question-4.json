@@ -1,0 +1,29 @@
+{
+  "v": 2,
+  "id": "dec-order-csv-question-4",
+  "about": "調べること",
+  "text": "エラーになった注文の店舗コードは、どれか。fyuuki0jp が本部に聞く。質問の文は、まだ送っていない。答えを見て、convert.mjs を直すかを決める。",
+  "state": "未回答",
+  "why": "",
+  "basis": [
+    {
+      "kind": "本人",
+      "text": "本部に送る質問の全文。",
+      "path": "ito/sources/order-csv-question/question-to-headquarters.md",
+      "commit": "6513530d5b3c8ca4a5fbb49b9febb24460844b2d",
+      "at": "「教えてほしいこと」の 1 つ目"
+    },
+    {
+      "kind": "本人",
+      "text": "本部に送る文は、まだ送っていない。これから本人が送り、答えが来たら伝える。答えを見て、直すかを決める。",
+      "path": "ito/sources/order-csv-question/pasted.md",
+      "commit": "6513530d5b3c8ca4a5fbb49b9febb24460844b2d",
+      "at": "はじめの段落と、「答えで決まること」"
+    }
+  ],
+  "applies": "",
+  "check": null,
+  "replaces": null,
+  "by": "fyuuki0jp",
+  "when": "2026-12-22T05:13:59Z"
+}

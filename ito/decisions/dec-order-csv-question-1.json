@@ -1,0 +1,43 @@
+{
+  "v": 2,
+  "id": "dec-order-csv-question-1",
+  "about": "作るか",
+  "text": "注文 CSV の変換（convert.mjs）を直すか",
+  "state": "あとで",
+  "why": "本部の答えを見て、直すかを決める。本部が文字を受け取れないのに直すと、今は数で送っている店舗コード 118 もエラーになる。",
+  "basis": [
+    {
+      "kind": "本人",
+      "text": "本部の答えが来るまで直さない。それまで、007 は 7、0600001 は 600001 のまま送る。実装の依頼はまだ作らない。",
+      "path": "ito/sources/order-csv-question/pasted.md",
+      "commit": "6513530d5b3c8ca4a5fbb49b9febb24460844b2d",
+      "at": "題名と、はじめの段落"
+    },
+    {
+      "kind": "発言",
+      "text": "依頼した本人の発言。「店舗が見つからない」という照合エラーが出ている。変換で値が変わることがエラーの原因かは、確かめていない。",
+      "path": "ito/sources/order-csv-question/pasted.md",
+      "commit": "6513530d5b3c8ca4a5fbb49b9febb24460844b2d",
+      "at": "「背景」"
+    },
+    {
+      "kind": "発言",
+      "text": "依頼した本人の発言。本部が文字を受け取れないのに直すと、今は数で送っている店舗コード 118 もエラーになる。",
+      "path": "ito/sources/order-csv-question/pasted.md",
+      "commit": "6513530d5b3c8ca4a5fbb49b9febb24460844b2d",
+      "at": "「答えで決まること」"
+    },
+    {
+      "kind": "見た",
+      "text": "変換すると、店舗コード 007 は 7、郵便番号 0600001 は 600001 になった。店舗コード 118 は数の 118 になった。",
+      "path": "ito/sources/order-csv-question/run-result.md",
+      "commit": "6513530d5b3c8ca4a5fbb49b9febb24460844b2d",
+      "at": "表の 2 行目と 4 行目"
+    }
+  ],
+  "applies": "",
+  "check": null,
+  "replaces": null,
+  "by": "fyuuki0jp",
+  "when": "2026-12-22T05:13:59Z"
+}
