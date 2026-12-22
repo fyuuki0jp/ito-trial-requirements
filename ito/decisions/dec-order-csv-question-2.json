@@ -1,0 +1,29 @@
+{
+  "v": 2,
+  "id": "dec-order-csv-question-2",
+  "about": "約束",
+  "text": "注文 CSV を変換すると、店舗コードは、数字だけでも英字入りでも、CSV に書いてある文字のまま送られる。",
+  "state": "守る",
+  "why": "",
+  "basis": [
+    {
+      "kind": "本人",
+      "text": "直すなら、店舗コードは、数字だけでも英字入りでも、CSV に書いてある文字のまま送る。",
+      "path": "ito/sources/order-csv-question/pasted.md",
+      "commit": "6513530d5b3c8ca4a5fbb49b9febb24460844b2d",
+      "at": "「直すなら守ること」の 1 つ目"
+    },
+    {
+      "kind": "見た",
+      "text": "今の変換では、007 は 7、0042 は 42、118 は 118、1e3 は 1000 と、どれも数になった。A03 は文字のままだった。",
+      "path": "ito/sources/order-csv-question/run-result.md",
+      "commit": "6513530d5b3c8ca4a5fbb49b9febb24460844b2d",
+      "at": "表の「店舗コード」の列"
+    }
+  ],
+  "applies": "直すとき、数字だけの店舗コードと英字入りの店舗コードの両方で守る。今の変換で試したのは、orders.csv の 5 件（007、0042、118、A03、1e3）。直した変換はまだ無く、試していない。",
+  "check": null,
+  "replaces": null,
+  "by": "fyuuki0jp",
+  "when": "2026-12-22T05:13:59Z"
+}
